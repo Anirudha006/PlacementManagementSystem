@@ -1,0 +1,231 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BACKGROUND – MATCHING YOUR IMAGE */
+body.split-bg {
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(
+        135deg,
+        #3b2b7a 0%,
+        #7a3b6d 30%,
+        #c94b5a 60%,
+        #f39c6b 100%
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+}
+/* ---------- GLOBAL TEXT ---------- */
+body {
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;              /* ⬅ increased base font */
+    color: #f5f5f5;
+}
+
+/* ---------- TITLES ---------- */
+.page-title {
+    font-size: 34px;              /* ⬅ BIG & visible */
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* ---------- BUTTONS ---------- */
+.btn,
+button,
+input[type="submit"],
+.dashboard-links a {
+    display: block;
+    width: 100%;
+    padding: 16px 22px;           /* ⬅ BIG click area */
+    font-size: 18px;              /* ⬅ readable */
+    font-weight: 600;
+    text-align: center;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: white;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    margin: 12px 0;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+    transition: all 0.3s ease;
+}
+
+.btn:hover,
+.dashboard-links a:hover,
+button:hover,
+input[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.5);
+}
+
+/* ---------- FORM INPUTS ---------- */
+input,
+select {
+    font-size: 17px;              /* ⬅ readable input text */
+    padding: 14px;
+    border-radius: 12px;
+}
+
+/* CENTER WRAPPER */
+.page-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* GLASS CARD */
+.glass-card {
+    width: 460px;
+    padding: 40px;
+    border-radius: 26px;
+    background: rgba(255, 255, 255, 0.14);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    box-shadow:
+        0 25px 50px rgba(0, 0, 0, 0.35),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.2);
+    text-align: center;
+}
+
+
+/* FORM ELEMENTS */
+.glass-card input,
+.glass-card select {
+    width: 100%;
+    padding: 15px 18px;
+    margin-bottom: 18px;
+    border-radius: 16px;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    background: rgba(255, 255, 255, 0.92);
+    color: #222;
+}
+
+
+.glass-card button:hover,
+.glass-card input[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.55);
+}
+
+/* DASHBOARD LINKS */
+.dashboard-links a {
+    display: block;
+    margin: 14px 0;
+    padding: 14px;
+    border-radius: 16px;
+    text-decoration: none;
+    color: #ffffff;
+    background: rgba(255,255,255,0.18);
+    transition: background 0.25s ease;
+}
+
+.dashboard-links a:hover {
+    background: rgba(255,255,255,0.28);
+}
+
+/* TABLES */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    color: #fff;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid rgba(255,255,255,0.25);
+}
+
+/* BACK LINK */
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    color: #fff;
+    text-decoration: none;
+    opacity: 0.85;
+}
+
+.back-link:hover {
+    opacity: 1;
+}
+/* ============================= */
+/* PINK PREMIUM DASHBOARD THEME */
+/* ============================= */
+
+.pink-bg {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #7d3c5f, #c94b5f);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page-center {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dashboard-card {
+    width: 420px;
+    padding: 40px;
+    text-align: center;
+}
+
+.page-title {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.dashboard-buttons {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Primary dashboard buttons */
+.btn-primary {
+    display: block;
+    padding: 16px;
+    border-radius: 14px;
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    text-decoration: none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+/* Logout button */
+.btn-danger {
+    display: block;
+    padding: 16px;
+    border-radius: 14px;
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    background: linear-gradient(135deg, #dc2626, #991b1b);
+    text-decoration: none;
+}
+
+.btn-danger:hover {
+    transform: translateY(-2px);
+}
